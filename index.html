@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#170d10">
+  <meta name="description" content="Территория без буллинга — информационный проект о травле, поддержке и безопасном общении.">
+  <title>Территория без буллинга</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#home"><span class="logo-mark">ТБ</span> ТЕРРИТОРИЯ <b>БЕЗ БУЛЛИНГА</b></a>
+    <nav class="nav" id="nav">
+      <a href="#about">О проблеме</a>
+      <a href="#types">Виды травли</a>
+      <a href="#help">Как помочь</a>
+      <a href="#test">Тест</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">☼</button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="dot"></span> СОЦИАЛЬНЫЙ ПРОЕКТ · ТОЧКА ВЫБОРА</div>
+        <h1>Травля —<br>это <span>не норма.</span></h1>
+        <p class="hero-subtitle">Каждый заслуживает уважения. Даже если он не похож на тебя. Даже если он думает иначе. Даже если он просто другой.</p>
+        <div class="hero-buttons">
+          <a class="btn btn-primary" href="#about">Узнать больше <span>↗</span></a>
+          <a class="btn btn-outline" href="#help">Как помочь?</a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span> Молчание не останавливает травлю. Поддержка — может.</div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-frame">
+          <img src="images/im1.jpg" alt="Поддержка и взаимопомощь между подростками" fetchpriority="high">
+          <div class="visual-label"><span>01 / 04</span><b>ВМЕСТЕ ПРОТИВ ТРАВЛИ</b></div>
+        </div>
+        <div class="floating-card">
+          <span class="floating-icon">✳</span>
+          <div><b>Ты не один</b><small>Помощь начинается с разговора</small></div>
+        </div>
+        <div class="hero-index">01 — 2026</div>
+      </div>
+      <div class="hero-bottom"><span>ЛИСТАЙТЕ ВНИЗ</span><span class="scroll-arrow">↓</span><span>УВАЖЕНИЕ НАЧИНАЕТСЯ С ТЕБЯ</span></div>
+    </section>
+
+    <section class="intro section" id="about">
+      <div class="section-top"><span>01 / ПОНИМАНИЕ</span><span>ЧТО ТАКОЕ БУЛЛИНГ?</span></div>
+      <div class="intro-grid">
+        <div>
+          <p class="eyebrow red">ВАЖНО ЗНАТЬ</p>
+          <h2>Это не шутка,<br>если <span>больно.</span></h2>
+        </div>
+        <div class="intro-copy">
+          <p class="large-copy">Буллинг — это систематическая травля человека, сопровождающаяся агрессией, унижением или намеренным исключением из коллектива.</p>
+          <p>Это не обычная ссора и не единичное разногласие. Травля повторяется, причиняет вред и часто сопровождается неравенством сил — физическим, социальным или психологическим.</p>
+          <div class="fact-row">
+            <div class="fact"><b>01</b><span>Повторяемость<br>действий</span></div>
+            <div class="fact"><b>02</b><span>Причинение<br>вреда</span></div>
+            <div class="fact"><b>03</b><span>Неравенство<br>сил</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="types section" id="types">
+      <div class="section-top"><span>02 / ФОРМЫ ТРАВЛИ</span><span>РАСПОЗНАЙ ЕЁ</span></div>
+      <div class="section-heading">
+        <h2>Буллинг бывает<br><span>разным.</span></h2>
+        <p>Не всегда травля выглядит как драка. Иногда самые болезненные действия остаются незаметными для окружающих.</p>
+      </div>
+      <div class="type-grid">
+        <article class="type-card">
+          <div class="type-number">01</div><div class="type-icon">✊</div>
+          <h3>Физический</h3>
+          <p>Толчки, удары, порча вещей, отбирание личных предметов и любые действия, направленные на причинение физического вреда.</p>
+          <span class="type-tag">ДЕЙСТВИЯ</span>
+        </article>
+        <article class="type-card">
+          <div class="type-number">02</div><div class="type-icon">◉</div>
+          <h3>Словесный</h3>
+          <p>Оскорбления, унизительные прозвища, угрозы, насмешки и распространение обидных слухов.</p>
+          <span class="type-tag">СЛОВА</span>
+        </article>
+        <article class="type-card">
+          <div class="type-number">03</div><div class="type-icon">◇</div>
+          <h3>Социальный</h3>
+          <p>Игнорирование, намеренная изоляция от группы, бойкот и попытки настроить других против человека.</p>
+          <span class="type-tag">ИЗОЛЯЦИЯ</span>
+        </article>
+        <article class="type-card">
+          <div class="type-number">04</div><div class="type-icon">⌘</div>
+          <h3>Кибербуллинг</h3>
+          <p>Травля в интернете: оскорбления в сообщениях, публикация личных данных, унизительные фото и угрозы онлайн.</p>
+          <span class="type-tag">ИНТЕРНЕТ</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="quote-section">
+      <div class="quote-mark">“</div>
+      <blockquote>Быть сильным — не значит унижать других. Быть сильным — значит не позволять унижать.</blockquote>
+      <span>ТВОЙ ВЫБОР ИМЕЕТ ЗНАЧЕНИЕ</span>
+    </section>
+
+    <section class="help section" id="help">
+      <div class="section-top"><span>03 / ПОДДЕРЖКА</span><span>ЧТО ДЕЛАТЬ?</span></div>
+      <div class="section-heading">
+        <h2>Твоя роль может<br><span>изменить ситуацию.</span></h2>
+        <p>Выбери ситуацию, которая ближе тебе. Здесь нет необходимости справляться в одиночку.</p>
+      </div>
+      <div class="role-layout">
+        <div class="role-tabs" role="tablist" aria-label="Выбери свою ситуацию">
+          <button class="role-tab active" data-role="victim" role="tab" aria-selected="true">01 <span>Меня травят</span><b>↗</b></button>
+          <button class="role-tab" data-role="witness" role="tab" aria-selected="false">02 <span>Я свидетель</span><b>↗</b></button>
+          <button class="role-tab" data-role="aggressor" role="tab" aria-selected="false">03 <span>Я обижаю других</span><b>↗</b></button>
+        </div>
+        <div class="role-content" id="roleContent" role="tabpanel" aria-live="polite">
+          <span class="eyebrow red">ТЫ НЕ ВИНОВАТ</span>
+          <h3>Если травят тебя</h3>
+          <p>Никто не заслуживает унижения. Тебе не нужно терпеть или доказывать, что ты достаточно сильный.</p>
+          <ul>
+            <li>Расскажи взрослому, которому доверяешь.</li>
+            <li>Сохраняй сообщения и другие доказательства травли.</li>
+            <li>Не оставайся один на один с теми, кто угрожает.</li>
+            <li>Обратись к школьному психологу или близким.</li>
+          </ul>
+          <div class="role-tip">Помни: просить о помощи — не слабость, а важный шаг к безопасности.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="scenario section">
+      <div class="section-top"><span>04 / ПРОВЕРЬ СЕБЯ</span><span>ИНТЕРАКТИВНЫЙ СЦЕНАРИЙ</span></div>
+      <div class="scenario-grid">
+        <div>
+          <p class="eyebrow red">А ЧТО БЫ СДЕЛАЛ ТЫ?</p>
+          <h2>Обычная ситуация.<br><span>Важный выбор.</span></h2>
+          <p class="scenario-description">Представь: в общем чате одноклассники публикуют унизительную фотографию ученика и смеются над ним.</p>
+          <div class="scenario-counter" id="scenarioCounter">СИТУАЦИЯ 01 / 03</div>
+        </div>
+        <div class="scenario-box">
+          <div class="scenario-question" id="scenarioQuestion">Как ты поступишь?</div>
+          <div class="scenario-options" id="scenarioOptions">
+            <button class="scenario-option" data-choice="0">Поддержу насмешки, чтобы не выделяться <span>↗</span></button>
+            <button class="scenario-option" data-choice="1">Напишу, что это неприятно, и поддержу человека <span>↗</span></button>
+            <button class="scenario-option" data-choice="2">Сохраню доказательства и сообщу взрослому <span>↗</span></button>
+          </div>
+          <div class="scenario-feedback" id="scenarioFeedback" aria-live="polite"></div>
+          <button class="text-button hidden" id="nextScenario">Следующая ситуация →</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="test section" id="test">
+      <div class="section-top"><span>05 / МИНИ-ТЕСТ</span><span>ПРОВЕРЬ СВОИ ЗНАНИЯ</span></div>
+      <div class="test-grid">
+        <div class="test-intro">
+          <p class="eyebrow red">5 ВОПРОСОВ</p>
+          <h2>Насколько ты<br><span>разбираешься?</span></h2>
+          <p>Ответь на вопросы о буллинге и узнай, насколько хорошо ты умеешь распознавать травлю и правильно реагировать на неё.</p>
+          <div class="test-meta"><span>01 — 05</span><span>~ 2 МИНУТЫ</span></div>
+        </div>
+        <div class="quiz-box" id="quizBox">
+          <div class="quiz-progress"><div id="quizProgress"></div></div>
+          <div class="quiz-top"><span id="quizStep">ВОПРОС 01 / 05</span><span id="quizPercent">20%</span></div>
+          <h3 id="quizQuestion">Что является одним из главных признаков буллинга?</h3>
+          <div class="quiz-answers" id="quizAnswers"></div>
+          <div class="quiz-footer"><span id="quizHint">Выбери один вариант ответа</span><button class="btn btn-primary" id="quizNext" disabled>Далее ↗</button></div>
+        </div>
+        <div class="quiz-result hidden" id="quizResult" aria-live="polite">
+          <span class="eyebrow red">ТВОЙ РЕЗУЛЬТАТ</span>
+          <div class="result-score" id="resultScore">0/5</div>
+          <h3 id="resultTitle">Результат</h3>
+          <p id="resultText"></p>
+          <button class="btn btn-primary" id="restartQuiz">Пройти ещё раз ↻</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="pledge section">
+      <div class="section-top"><span>06 / ЛИЧНЫЙ ВЫБОР</span><span>МАЛЕНЬКИЕ ДЕЙСТВИЯ</span></div>
+      <div class="pledge-grid">
+        <div>
+          <p class="eyebrow red">НАЧНИ С СЕБЯ</p>
+          <h2>Создадим среду,<br>где <span>уважают.</span></h2>
+          <p>Отметь действия, которые готов применять в повседневной жизни. Каждый пункт — твой личный вклад в атмосферу без травли.</p>
+          <div class="pledge-progress"><div class="progress-track"><div id="pledgeProgress"></div></div><span id="pledgeCount">0 / 5</span></div>
+        </div>
+        <div class="pledge-list">
+          <label><input type="checkbox" class="pledge-check"><span class="custom-check">✓</span><span>Не унижать других ради смеха.</span></label>
+          <label><input type="checkbox" class="pledge-check"><span class="custom-check">✓</span><span>Не распространять обидные слухи.</span></label>
+          <label><input type="checkbox" class="pledge-check"><span class="custom-check">✓</span><span>Поддерживать тех, кто оказался один.</span></label>
+          <label><input type="checkbox" class="pledge-check"><span class="custom-check">✓</span><span>Не участвовать в травле в интернете.</span></label>
+          <label><input type="checkbox" class="pledge-check"><span class="custom-check">✓</span><span>Обращаться за помощью, если вижу опасность.</span></label>
+          <div class="pledge-complete hidden" id="pledgeComplete">✳ Отлично! Начало положено. Твой выбор имеет значение.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="support-banner">
+      <div class="support-image"><img src="images/im2.jpg" alt="Люди поддерживают друг друга" loading="lazy"></div>
+      <div class="support-copy">
+        <p class="eyebrow">ЕСЛИ ТЕБЕ НУЖНА ПОМОЩЬ</p>
+        <h2>Не оставайся<br><span>с этим один.</span></h2>
+        <p>Обратись к человеку, которому доверяешь: родителям, педагогу, школьному психологу или другому взрослому. Если существует непосредственная угроза безопасности — обратись в экстренные службы своего региона.</p>
+        <a class="btn btn-light" href="#resources">Куда обратиться ↓</a>
+      </div>
+    </section>
+
+    <section class="resources section" id="resources">
+      <div class="section-top"><span>07 / ПОЛЕЗНОЕ</span><span>КУДА ОБРАТИТЬСЯ</span></div>
+      <h2>Помощь — это <span>нормально.</span></h2>
+      <div class="resource-grid">
+        <article><span>01</span><h3>Родители и близкие</h3><p>Начни разговор с человеком, которому доверяешь. Расскажи, что произошло, и попроси помочь.</p></article>
+        <article><span>02</span><h3>Школьный психолог</h3><p>Специалист поможет разобраться в ситуации, найти поддержку и обсудить дальнейшие действия.</p></article>
+        <article><span>03</span><h3>Администрация школы</h3><p>Обратись к классному руководителю, социальному педагогу или администрации, если травля происходит в школе.</p></article>
+      </div>
+      <div class="emergency-note"><b>Важно</b><span>При угрозах физической расправы, насилии или непосредственной опасности не пытайся решить ситуацию самостоятельно — обратись к взрослым и в местные экстренные службы.</span></div>
+    </section>
+
+    <section class="final-cta">
+      <p class="eyebrow">ТВОЙ ВЫБОР — ЭТО ВАЖНО</p>
+      <h2>Мир начинается<br>с <span>уважения.</span></h2>
+      <p>Не будь причиной чужой боли. Будь человеком, рядом с которым безопасно.</p>
+      <a href="#home" class="btn btn-light">Вернуться наверх ↑</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="logo" href="#home"><span class="logo-mark">ТБ</span> ТЕРРИТОРИЯ <b>БЕЗ БУЛЛИНГА</b></a>
+    <p>Социальный проект о взаимном уважении и безопасной среде.</p>
+    <span>© 2026 · ТОЧКА ВЫБОРА</span>
+  </footer>
+</body>
+</html>
